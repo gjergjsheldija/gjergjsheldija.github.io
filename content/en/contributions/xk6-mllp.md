@@ -1,9 +1,18 @@
 ---
-title: Xk6-MLLP - MLLP Extension for xk6
+title: "xk6-MLLP: MLLP Extension for k6"
 date: 2025-06-01
+weight: 70
 draft: false
-description: "Open source plugin that adds MLLP support to the xk6 load testing tool."
-featured_image: "/images/k6.webp"
+description: "Open-source Go extension that adds MLLP support to the k6 load testing tool for stress-testing HL7 healthcare interfaces."
+featured_image: "/images/xk6_mllp_featured.png"
+tags: ["HL7v2", "MLLP", "k6", "Go", "Performance Testing", "Healthcare", "Interoperability"]
 ---
 
-Xk6-MLLP is an open-source plugin that extends the xk6 load testing tool by adding support for the MLLP (Minimal Lower Layer Protocol) protocol. This extension enables users to perform load testing on healthcare applications that utilize MLLP for HL7 message transmission, facilitating performance evaluation and optimization in healthcare IT systems.
+**xk6-mllp** is an open-source Go extension for the [k6](https://k6.io/) load testing tool that adds native support for **MLLP (Minimal Lower Layer Protocol)** over TCP.
+
+It enables healthcare engineering teams to load-test and benchmark HL7 integration engines (such as Mirth Connect, Rhapsody, or Cloverleaf) using modern k6 performance testing scripts.
+
+### Links
+
+- [View source on GitHub](https://github.com/gjergjsheldija/xk6-mllp)
+- [Blog Post: Stress-Testing HL7 Interfaces: A Guide to xk6-MLLP](/blog/2026-01-23-stress-testing-hl7-mllp-xk6/)
