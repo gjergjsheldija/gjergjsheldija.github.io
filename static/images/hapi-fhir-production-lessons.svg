@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Ten lessons from running HAPI FHIR in production, sketched on paper" font-family="Trebuchet MS, Verdana, sans-serif">
+  <defs>
+    <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="6"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#b9926b"/>
+  <g stroke="#a67f5a" stroke-width="3" fill="none" opacity="0.7" filter="url(#rough)">
+    <path d="M0 110H1600M0 300H1600M0 520H1600M0 730H1600"/>
+  </g>
+
+  <g filter="url(#rough)">
+    <rect x="106" y="76" width="1400" height="760" fill="#000" opacity="0.15"/>
+    <rect x="90" y="60" width="1400" height="760" fill="#f6f1e4"/>
+  </g>
+
+  <g fill="#333" text-anchor="middle">
+    <text x="790" y="148" font-size="54" letter-spacing="3">RUNNING HAPI FHIR IN PRODUCTION</text>
+    <text x="790" y="196" font-size="28" fill="#6b6255">ten lessons, in the order I would build them</text>
+  </g>
+
+  <!-- server -->
+  <g filter="url(#rough)" stroke="#444" stroke-width="3">
+    <g fill="#c9d6df">
+      <rect x="170" y="280" width="260" height="90" rx="10"/>
+      <rect x="170" y="385" width="260" height="90" rx="10"/>
+      <rect x="170" y="490" width="260" height="90" rx="10"/>
+    </g>
+    <g fill="#a9bf9a">
+      <circle cx="210" cy="325" r="12"/>
+      <circle cx="210" cy="430" r="12"/>
+    </g>
+    <circle cx="210" cy="535" r="12" fill="#e3bc72"/>
+    <path d="M250 325H390M250 430H390M250 535H390" fill="none"/>
+    <path d="M430 430C480 430 480 380 530 380" fill="none" stroke-dasharray="10 9"/>
+  </g>
+  <text x="300" y="630" text-anchor="middle" font-size="30" fill="#333">HAPI SERVER</text>
+
+  <!-- latency chart -->
+  <g filter="url(#rough)" fill="none" stroke-width="4">
+    <path d="M170 670V770H430" stroke="#444"/>
+    <path d="M180 750L210 735L235 745L265 710L290 738L320 728L345 682L370 732L420 720" stroke="#c99a3f"/>
+  </g>
+  <text x="300" y="800" text-anchor="middle" font-size="22" fill="#6b6255">p95 latency</text>
+
+  <!-- ten notes -->
+  <g filter="url(#rough)" stroke="#444" stroke-width="2.5">
+    <g fill="#cfdcc2">
+      <rect x="540" y="250" width="420" height="82" rx="8"/>
+      <rect x="540" y="357" width="420" height="82" rx="8"/>
+    </g>
+    <g fill="#c9d6df">
+      <rect x="540" y="464" width="420" height="82" rx="8"/>
+      <rect x="540" y="571" width="420" height="82" rx="8"/>
+    </g>
+    <g fill="#eed9ab">
+      <rect x="540" y="678" width="420" height="82" rx="8"/>
+      <rect x="1000" y="250" width="420" height="82" rx="8"/>
+    </g>
+    <g fill="#e8c8b4">
+      <rect x="1000" y="357" width="420" height="82" rx="8"/>
+      <rect x="1000" y="464" width="420" height="82" rx="8"/>
+    </g>
+    <g fill="#ddd6c8">
+      <rect x="1000" y="571" width="420" height="82" rx="8"/>
+      <rect x="1000" y="678" width="420" height="82" rx="8"/>
+    </g>
+  </g>
+
+  <g font-size="28" fill="#2f2b26">
+    <text x="568" y="301">1. Observability first</text>
+    <text x="568" y="408">2. Correlation IDs</text>
+    <text x="568" y="515">3. Audit as a feature</text>
+    <text x="568" y="622">4. Authorization</text>
+    <text x="568" y="729">5. Background jobs</text>
+    <text x="1028" y="301">6. IG installs = migrations</text>
+    <text x="1028" y="408">7. Scripting with care</text>
+    <text x="1028" y="515">8. Terminology latency</text>
+    <text x="1028" y="622">9. Test scenarios</text>
+    <text x="1028" y="729">10. Ugly sandbox data</text>
+  </g>
+</svg>
